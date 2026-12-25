@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美艺术ppt_欧美艺术课件模板_欧美艺术风格演示文稿</title>
+<meta name="description" content="欧美艺术ppt主题站，提供巴洛克、印象派、现代主义等欧美艺术风格演示文稿模板、课件案例与制作指南，助你快速完成高质量艺术课件。">
+<meta name="keywords" content="欧美艺术ppt,欧美艺术课件模板,欧美艺术风格演示文稿">
+<meta name="author" content="欧美艺术ppt">
+<link rel="canonical" href="https://www.oumeiyishu-ppt.example/">
+<style>
+:root{
+  --ink:#10203a;
+  --ink-2:#2a3b57;
+  --muted:#5c6b82;
+  --line:#e2e8f2;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --brand:#1e4fd8;
+  --brand-2:#0f9d8a;
+  --gold:#c8912a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,32,58,.08);
+  --shadow-hi:0 18px 46px rgba(16,32,58,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid rgba(30,79,216,.45);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* top bar */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),#1b3a6b);
+  color:#e8eefb;
+  font-size:.84rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:space-between;padding:.5rem 0;}
+.topbar strong{color:#ffd98a;font-weight:600;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.16rem;font-weight:800;color:var(--ink);letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(30,79,216,.3);
+}
+.logo span.kw{color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8eefc;color:var(--brand);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 88% -10%,rgba(15,157,138,.22),transparent 60%),
+    radial-gradient(800px 420px at 4% 110%,rgba(30,79,216,.20),transparent 62%),
+    linear-gradient(150deg,#0e1f38,#17335e 55%,#1c4278);
+  color:#eaf1ff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:linear-gradient(180deg,black,transparent 78%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffd98a;border:1px solid rgba(255,217,138,.45);border-radius:999px;padding:.25rem .85rem;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.18;margin:0 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:#8fe3d3;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:#cddcf5;margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#2f6ef0);color:#fff;box-shadow:0 10px 26px rgba(30,79,216,.42);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(30,79,216,.55);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf1ff;border-color:rgba(255,255,255,.28);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);}
+.hero-stats div b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#a9bfe4;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 30px 60px rgba(0,0,0,.35);background:#0d1b31;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-cap{padding:.7rem 1rem;font-size:.82rem;color:#a9bfe4;background:rgba(0,0,0,.22);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:56ch;margin-bottom:1.8rem;}
+.sec-tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-2);background:rgba(15,157,138,.12);border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.25;margin:0 0 .7rem;}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(30,79,216,.28);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);min-width:0;width:min(240px,60vw);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(30,79,216,.14);}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-weight:700;font-size:.9rem;
+}
+.search-box button:hover{background:#1741b8;}
+.filter-note{font-size:.84rem;color:var(--muted);margin:-.6rem 0 1.2rem;min-height:1.2rem;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hi);border-color:#c9d8f7;}
+.card-thumb{position:relative;background:#e9eef8;aspect-ratio:16/10;overflow:hidden;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(16,32,58,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.04rem;margin:0;line-height:1.4;}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.1rem;}
+.tag{font-size:.72rem;color:var(--brand-2);background:rgba(15,157,138,.1);border-radius:6px;padding:.12rem .5rem;}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:10px;
+  padding:.36rem .7rem;font-size:.82rem;font-weight:600;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:#eef3ff;}
+.icon-btn.liked{background:#fff0f2;border-color:#f0a3af;color:#c2334b;}
+.icon-btn.saved{background:#eefaf6;border-color:#9ad8c8;color:#0b7d6d;}
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* timeline / guide */
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start;}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.steps li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.steps li:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.step-no{
+  width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+}
+.steps h3{margin:0 0 .25rem;font-size:1rem;}
+.steps p{margin:0;font-size:.88rem;color:var(--muted);}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;box-shadow:var(--shadow);
+}
+.panel img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;margin-bottom:.9rem;}
+.panel h3{margin:0 0 .5rem;font-size:1.1rem;}
+.panel p{font-size:.9rem;color:var(--muted);margin:0 0 .8rem;}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.kv div{background:#f3f6fd;border-radius:10px;padding:.6rem .7rem;}
+.kv b{display:block;font-size:.95rem;color:var(--brand);}
+.kv span{font-size:.78rem;color:var(--muted);}
+
+/* info strip */
+.strip{
+  background:linear-gradient(120deg,#0f2a52,#1c4b8b 60%,#0f9d8a);
+  color:#eaf1ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem;
+}
+.strip h2{color:#fff;font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.4rem;}
+.strip p{color:#c3d6f3;font-size:.9rem;margin:0;}
+.strip .num{font-size:1.7rem;font-weight:800;color:#ffd98a;display:block;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:820px;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.faq details[open]{border-color:#c9d8f7;box-shadow:var(--shadow);}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 1.1rem;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:transform .2s ease;}
+.faq details[open] summary::after{content:"－";}
+.faq .a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.9rem;}
+
+/* footer */
+.site-footer{background:#0c1a30;color:#a8bcdc;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h2{font-size:1rem;color:#fff;margin:0 0 .7rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#a8bcdc;font-size:.86rem;}
+.site-footer a:hover{color:#ffd98a;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#10203a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 16px 36px rgba(0,0,0,.3);z-index:80;opacity:0;transition:all .28s ease;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,20,38,.62);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.open{display:grid;}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.btn-sm{padding:.5rem 1.1rem;font-size:.88rem;border-radius:10px;font-weight:700;}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2);}
+.btn-line:hover{border-color:var(--brand);color:var(--brand);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 12px 28px rgba(30,79,216,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .guide-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw .9rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px;font-size:1rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .footer-grid{grid-template-columns:1fr;}
+  .kv{grid-template-columns:1fr 1fr;}
+  .hero-stats{gap:1rem 1.6rem;}
+}
+@media (max-width:480px){
+  .card-actions{flex-wrap:wrap;}
+  .strip{gap:1rem;}
+  .topbar .wrap{font-size:.78rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美艺术ppt",
+  "alternateName":"欧美艺术ppt模板与课件资源",
+  "url":"https://www.oumeiyishu-ppt.example/",
+  "inLanguage":"zh-CN",
+  "description":"欧美艺术ppt主题站，提供巴洛克、印象派、现代主义等欧美艺术风格演示文稿模板、课件案例与制作指南。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"欧美艺术ppt",
+    "url":"https://www.oumeiyishu-ppt.example/"
+  },
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "@id":"https://www.oumeiyishu-ppt.example/#top"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<div class="topbar">
+  <div class="wrap">
+    <span>欧美艺术ppt · 专注艺术风格演示文稿与课件设计</span>
+    <span>持续更新 <strong>2026/12/24</strong></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧美艺术ppt 首页">
+      <span class="logo-mark" aria-hidden="true">A</span>
+      <span>欧美<span class="kw">艺术ppt</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery" aria-current="true">风格模板</a></li>
+        <li><a href="#guide">制作指南</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">European &amp; American Art Deck</span>
+        <h1 id="heroTitle">欧美艺术ppt：把艺术史讲成一场<em>有节奏的视觉叙事</em></h1>
+        <p class="lead">从巴洛克的明暗对照，到印象派的光色实验，再到现代主义的几何秩序，欧美艺术ppt 以整合同类视觉语言的方式，为艺术课程、展览导览与创意汇报提供可直接取用的演示文稿思路与模板。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览风格模板 →</a>
+          <a class="btn btn-ghost" href="#guide">查看制作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>48+</b><span>欧美艺术风格版面</span></div>
+          <div><b>6</b><span>艺术时期专题分类</span></div>
+          <div><b>12</b><span>可直接替换的图版示意图</span></div>
+          <div><b>4:3 / 16:9</b><span>双比例适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1200&q=70" alt="欧美艺术ppt 展示页所使用的博物馆展厅与绘画陈列场景">
+        <figcaption class="hero-cap">欧美艺术ppt · 展厅式版面意象：留白、画框与解说文字的三段式关系</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Style Library</span>
+        <h2 id="galleryTitle">按艺术时期筛选欧美艺术ppt风格版面</h2>
+        <p>不同时期的欧美艺术拥有各自的色彩秩序与构图习惯。选择对应标签，即可快速找到与讲授主题契合的演示文稿方案。</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="风格筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="baroque" aria-pressed="false">巴洛克与古典</button>
+        <button class="chip" data-filter="impression" aria-pressed="false">印象派</button>
+        <button class="chip" data-filter="modern" aria-pressed="false">现代主义</button>
+        <button class="chip" data-filter="design" aria-pressed="false">平面与海报</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索模板</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card reveal" data-cat="baroque" data-key="巴洛克 明暗 古典 油画 宗教">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?auto=format&fit=crop&w=800&q=70" alt="巴洛克时期宗教绘画的深色背景与强光对比，用于欧美艺术ppt封面设计">
+            <span class="badge">巴洛克</span>
+          </div>
+          <div class="card-body">
+            <h3>明暗对照式封面：巴洛克戏剧光</h3>
+            <p>以深褐底色配单一主光源构图，封面文字压在阴影区，适合宗教题材与古典绘画导论。</p>
+            <div class="tags"><span class="tag">油画质感</span><span class="tag">暗调</span><span class="tag">16:9</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="126">♥ 喜欢 <span>126</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="impression" data-key="印象派 光色 户外 莫奈 雷诺阿">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=70" alt="印象派油画中的笔触与水面反光，作为欧美艺术ppt的印象派章节配图">
+            <span class="badge">印象派</span>
+          </div>
+          <div class="card-body">
+            <h3>光色实验：印象派户外写生页</h3>
+            <p>低饱和蓝绿与暖黄并置，页面留出大面积天空，用于讲解光色分解与时间感。</p>
+            <div class="tags"><span class="tag">笔触</span><span class="tag">自然光</span><span class="tag">章节页</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="94">♥ 喜欢 <span>94</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="modern" data-key="现代主义 几何 构成 抽象 包豪斯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=70" alt="现代主义几何构成作品照片，展示色块与线条的对比关系">
+            <span class="badge">现代主义</span>
+          </div>
+          <div class="card-body">
+            <h3>几何秩序：现代主义构成分析页</h3>
+            <p>用色块网格拆解画面结构，左侧图版右侧分析，适合形式分析与设计史课程。</p>
+            <div class="tags"><span class="tag">构成</span><span class="tag">色块</span><span class="tag">分析页</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="158">♥ 喜欢 <span>158</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="design" data-key="海报 平面 排版 复古 字体">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="墙面上张贴的欧美复古海报与字体排版细节，适用于欧美艺术ppt平面设计章节">
+            <span class="badge">平面海报</span>
+          </div>
+          <div class="card-body">
+            <h3>复古海报体：字体与版面节奏</h3>
+            <p>粗衬线标题搭配压缩正文，加入做旧纸纹，用于艺术展览宣传与平面设计专题。</p>
+            <div class="tags"><span class="tag">字体</span><span class="tag">海报</span><span class="tag">复古</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="77">♥ 喜欢 <span>77</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="baroque" data-key="古典 雕塑 展厅 米开朗基罗">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=800&q=70" alt="欧洲古典雕塑展厅局部，用于欧美艺术ppt雕塑专题的图版页">
+            <span class="badge">古典雕塑</span>
+          </div>
+          <div class="card-body">
+            <h3>雕塑图版页：体块与回旋动势</h3>
+            <p>大图居中、解说文字环绕底部，突出体块关系与视线引导，适合导览式讲解。</p>
+            <div class="tags"><span class="tag">雕塑</span><span class="tag">展厅</span><span class="tag">图版</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="63">♥ 喜欢 <span>63</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="impression" data-key="后印象 梵高 旋涡 夜色 色彩">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="绘画颜料与调色板特写，代表欧美艺术ppt后印象派色彩专题">
+            <span class="badge">后印象</span>
+          </div>
+          <div class="card-body">
+            <h3>旋涡笔势：色彩情绪表达页</h3>
+            <p>用流动曲线引导视线，配合高饱和色彩块，讲解主观情绪与色彩象征的关联。</p>
+            <div class="tags"><span class="tag">情绪</span><span class="tag">色彩</span><span class="tag">过渡页</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112">♥ 喜欢 <span>112</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="modern" data-key="现代建筑 极简 网格 光影">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70" alt="现代主义建筑立面与光影关系照片，用于欧美艺术ppt建筑章节">
+            <span class="badge">现代建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>立面构成：建筑与艺术的交叉页</h3>
+            <p>左右对称的双图对比格式，用比例线对标建筑立面与绘画构图的关系。</p>
+            <div class="tags"><span class="tag">建筑</span><span class="tag">对称</span><span class="tag">对比</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="85">♥ 喜欢 <span>85</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="design" data-key="版式 编辑 杂志 留白 网格">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="摊开的艺术画册与排版页面，展示留白与网格版式">
+            <span class="badge">编辑版式</span>
+          </div>
+          <div class="card-body">
+            <h3>画册式排版：留白与读图顺序</h3>
+            <p>以画册翻页逻辑组织内容，强调图文比例与阅读节奏，适合长篇艺术专题汇报。</p>
+            <div class="tags"><span class="tag">留白</span><span class="tag">网格</span><span class="tag">长文页</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="71">♥ 喜欢 <span>71</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">How to Build</span>
+        <h2 id="guideTitle">一份欧美艺术ppt的四步成稿法</h2>
+        <p>艺术类演示文稿的难点不在软件操作，而在“讲述顺序”。下面四步把一幅作品拆成可讲、可看、可记住的页面序列。</p>
+      </div>
+      <div class="guide-grid">
+        <ol class="steps reveal">
+          <li>
+            <span class="step-no">01</span>
+            <div>
+              <h3>确定时期与色彩主调</h3>
+              <p>先锁定艺术时期，再确定主色：古典偏深褐与鎏金，印象派偏浅蓝与暖黄，现代主义偏高对比色块。色彩一旦确定，整套欧美艺术ppt的视觉气质就有了统一依据。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">02</span>
+            <div>
+              <h3>用三页讲清一件作品</h3>
+              <p>第一页整图呈现，第二页局部放大讲细节，第三页给出结构与构图分析。三页一组，避免单页信息过载，也让观众有时间停留。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">03</span>
+            <div>
+              <h3>把文字压缩成短句与标注</h3>
+              <p>每页不超过三行正文，把长解释转为图旁标注。标注用细线连接画面对应位置，讲述时手指即能对应，这是艺术课件最有效的写法。</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no">04</span>
+            <div>
+              <h3>收尾页做一次脉络回看</h3>
+              <p>用时间轴或色彩序列重排前面出现过的作品，形成整体印象。观众带走的是这条线索，而不是零散的知识点。</p>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="panel reveal">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="艺术类书籍与工作台面，用于欧美艺术ppt制作流程示意">
+          <h3>版式参数速查</h3>
+          <p>以下参数适用于大多数欧美艺术ppt的视觉系统搭建，可直接在母版中设定。</p>
+          <div class="kv">
+            <div><b>72 / 84</b><span>标题与正文字号（16:9）</span></div>
+            <div><b>1.6</b><span>正文行距基准</span></div>
+            <div><b>3 行</b><span>单页正文上限</span></div>
+            <div><b>60%</b><span>图版区占页面面积</span></div>
+            <div><b>#1E4FD8</b><span>主色 · 结构蓝</span></div>
+            <div><b>#C8912A</b><span>辅色 · 古典金</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Scenarios</span>
+        <h2 id="scenesTitle">欧美艺术ppt常用于哪些场合</h2>
+        <p>同一套视觉语言在不同场景里承担不同任务，篇幅与讲述节奏也应随之调整。</p>
+      </div>
+      <div class="strip reveal">
+        <div>
+          <span class="num">课堂</span>
+          <h2>艺术史课程讲授</h2>
+          <p>以时期为线索，每节课 12～18 页，重点页保留整图，分析页拆解构图与技法，配合提问区留白。</p>
+        </div>
+        <div>
+          <span class="num">展览</span>
+          <h2>展览导览与宣发</h2>
+          <p>强调作品所在的年代背景与视觉特征，页面偏图像化，文字以导览短句和说明性标注为主。</p>
+        </div>
+        <div>
+          <span class="num">工作</span>
+          <h2>创意方案汇报</h2>
+          <p>借用欧美艺术的构图逻辑讲述品牌视觉思路，用色板、字体与版式对照呈现设计决策。</p>
+        </div>
+        <div>
+          <span class="num">分享</span>
+          <h2>艺术兴趣分享会</h2>
+          <p>页数更少、节奏更快，以作品故事和画家经历作为主线，穿插对比图与时间线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于欧美艺术ppt的常见问答</h2>
+        <p>整理了制作过程中最常被问到的几个问题，帮助快速落地。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>欧美艺术ppt应该优先选 16:9 还是 4:3？</summary>
+          <div class="a">现场投影与线上会议建议 16:9，图版区横向更宽，适合整幅作品展示；若需要打印讲义或配合老式投影设备，可选择 4:3 并把图版改为上下构图。同一套内容建议一次只固定一种比例，避免图文比例反复调整。</div>
+        </details>
+        <details>
+          <summary>作品图片与文字说明该占多少比例？</summary>
+          <div class="a">常规建议图版区约占页面面积的 60%，文字区约 30%，其余留给留白。艺术类演示文稿的阅读依赖图像细节，文字过多会挤压作品，导致观众看不清又想读，两者都做不到。</div>
+        </details>
+        <details>
+          <summary>不同时期的色彩可以混用在同一份欧美艺术ppt里吗？</summary>
+          <div class="a">可以使用，但需要设定统一的界面色。做法是让背景、线条与强调色保持稳定，只在图版区呈现各时期的原作色彩，这样既能体现风格差异，又不会让整套演示文稿显得杂乱。</div>
+        </details>
+        <details>
+          <summary>如何在页面上做构图分析标注而不遮挡作品？</summary>
+          <div class="a">采用半透明细线与编号标注，线宽控制在 1px 左右，颜色选取与原作对比明显的单一辅色；标注集中放在画面边缘并向外延伸，避免覆盖关键笔触与人物面部。</div>
+        </details>
+        <details>
+          <summary>页面文字少，会不会显得内容不够充分？</summary>
+          <div class="a">幻灯片承担的是提示与图像呈现，讲述的完整内容留在讲解和备注中。若需要承载较多文字，可以另设一页“阅读页”，用画册式排版集中呈现，而不是把所有说明压在图像页上。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">About</span>
+        <h2 id="aboutTitle">关于欧美艺术ppt</h2>
+        <p>我们持续整理欧美各艺术时期的视觉语言，并把它们转化为可复用的版面方法。</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=800&q=70" alt="画室中的画架与绘画工具，代表欧美艺术ppt内容来源的创作环境">
+            <span class="badge">内容来源</span>
+          </div>
+          <div class="card-body">
+            <h3>以作品为中心的整理方式</h3>
+            <p>每个风格专题都从具体作品出发，提炼构图、色彩与讲述顺序，再落到版式模块上，保证内容与页面形态一致。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497240182321-3f1f5c2c63cb?auto=format&fit=crop&w=800&q=70" alt="书页间的铅笔与手写笔记，象征欧美艺术ppt的排版规范与整理工作">
+            <span class="badge">版式规范</span>
+          </div>
+          <div class="card-body">
+            <h3>克制的视觉系统</h3>
+            <p>统一使用结构蓝与古典金作为强调色，标题、正文与标注保持稳定层级，让注意力集中在作品本身。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="建筑线条与图纸细节，表达欧美艺术ppt对比例与结构的重视">
+            <span class="badge">持续更新</span>
+          </div>
+          <div class="card-body">
+            <h3>按时期持续补充</h3>
+            <p>围绕古典、印象派、现代主义与平面设计四条主线扩充版面，并同步修正图版参数与配色对照。</p>
+          </div>
+        </article>
+      </div>
+      <div class="hero-actions reveal" style="margin-top:1.6rem;">
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制页面链接</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button" style="background:#fff;color:var(--ink-2);border-color:var(--line);">反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>欧美艺术ppt</h2>
+        <p>专注欧美艺术风格的演示文稿与课件版式整理，覆盖巴洛克、印象派、后印象、现代主义与复古平面设计等方向，提供可直接复用的视觉系统与讲述结构。</p>
+        <p>内容以作品为中心，强调留白、比例与阅读节奏，帮助课堂讲授、展览导览与创意汇报在同一套语言下完成表达。</p>
+      </div>
+      <div>
+        <h2>页面导航</h2>
+        <ul>
+          <li><a href="#gallery">风格模板库</a></li>
+          <li><a href="#guide">四步成稿法</a></li>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于本站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>热门方向</h2>
+        <ul>
+          <li><a href="#gallery">巴洛克与古典明暗</a></li>
+          <li><a href="#gallery">印象派光色实验</a></li>
+          <li><a href="#gallery">现代主义几何构成</a></li>
+          <li><a href="#gallery">欧美复古海报字体</a></li>
+          <li><a href="#guide">艺术课件版式参数</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美艺术ppt · 欧美艺术ppt模板与课件资源整理</span>
+      <span>更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈建议</h3>
+    <p>告诉我们你对欧美艺术ppt内容的期待，例如希望补充的艺术时期或版面类型。</p>
+    <label for="reportText" style="position:absolute;left:-9999px;">反馈内容</label>
+    <textarea id="reportText" rows="4" placeholder="例如：希望增加新艺术运动风格的版式…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-sm btn-line" id="reportCancel" type="button">取消</button>
+      <button class="btn btn-sm btn-primary" id="reportSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function renderFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.getAttribute('data-cat') === currentCat;
+      var text = ((card.querySelector('h3') ? card.querySelector('h3').textContent : '') + ' ' +
+                  (card.querySelector('p') ? card.querySelector('p').textContent : '') + ' ' +
+                  (card.getAttribute('data-key') || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyTip';
+        empty.className = 'empty';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+      empty.textContent = '没有找到匹配“' + (searchInput.value || '') + '”的风格版面，试试切换分类或输入“印象派”“海报”等关键词。';
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+    filterNote.textContent = '当前显示 ' + visible + ' 个风格版面' + (kw ? '，关键词：' + searchInput.value.trim() : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      renderFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(renderFilter, 160);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    renderFilter();
+    showToast('已按关键词筛选风格版面');
+  });
+  renderFilter();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记喜欢这一版式' : '已取消喜欢');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var reportText = document.getElementById('reportText');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('open');
+    reportText.focus();
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    reportModal.classList.remove('open');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    if(!reportText.value.trim()){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    reportModal.classList.remove('open');
+    reportText.value = '';
+    showToast('反馈已收到，感谢你的建议');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('open')){
+      reportModal.classList.remove('open');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动出现动效 ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+</body>
+</html>
