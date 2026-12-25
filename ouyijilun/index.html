@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧一级伦_欧一级伦精品家居_欧一级伦设计灵感</title>
+<meta name="description" content="欧一级伦专注现代精品家居与空间美学，提供欧一级伦原创家具、软装搭配与全屋设计服务，用克制设计与耐用材质打造舒适居所。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3b57;
+  --brand-2:#2f6f8f;
+  --accent:#c9744a;
+  --accent-soft:#f2e2d8;
+  --ink:#17222c;
+  --muted:#5b6b78;
+  --line:#dfe6ec;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,59,87,.10);
+  --shadow-sm:0 4px 14px rgba(31,59,87,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1200px,92%);margin-inline:auto}
+.wrap{padding-block:clamp(3rem,7vw,6rem)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,250,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.85rem}
+.logo{
+  font-size:clamp(1.25rem,2.4vw,1.6rem);
+  font-weight:800;letter-spacing:.08em;color:var(--brand);
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;transform:translateY(-1px)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:1.6rem}
+.nav a{
+  color:var(--ink);font-weight:600;font-size:.98rem;padding:.3rem 0;position:relative;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--accent);
+  transition:right .28s ease;
+}
+.nav a:hover::after,.nav a:focus-visible::after{right:0;text-decoration:none}
+.nav a.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  transition:background .25s ease,transform .25s ease;
+}
+.nav a.nav-cta::after{display:none}
+.nav a.nav-cta:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 520px at 82% -10%,rgba(47,111,143,.22),transparent 60%),
+    radial-gradient(900px 480px at 6% 110%,rgba(201,116,74,.16),transparent 60%),
+    linear-gradient(180deg,#eef4f8,#f5f8fa);
+  padding-block:clamp(3rem,8vw,6.5rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a4a2a;
+  font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.22;margin:.2rem 0 1rem;
+  color:var(--brand);letter-spacing:.01em;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--muted);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  border-radius:999px;padding:.85rem 1.6rem;font-weight:700;font-size:1rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s ease,box-shadow .22s ease,background .22s ease,color .22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-3px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-3px)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:1.6rem;background:var(--card);
+  border-radius:14px;padding:.8rem 1.1rem;box-shadow:var(--shadow);border-left:4px solid var(--accent);
+  font-size:.9rem;font-weight:700;color:var(--brand);
+}
+.hero-badge span{display:block;font-weight:500;color:var(--muted);font-size:.82rem}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2.2rem,5vw,3.2rem);
+  border-top:1px solid var(--line);padding-top:1.6rem;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* Section heading */
+.sec-head{max-width:46rem;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.sec-head h2{
+  font-size:clamp(1.55rem,3.4vw,2.3rem);color:var(--brand);line-height:1.3;margin:.3rem 0 .7rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+.sec-label{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.14em}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:.45rem 1.05rem;font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;min-width:220px;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.62rem 2.4rem .62rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,143,.18)}
+.search-box .hint{
+  position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-size:.8rem;color:var(--muted);pointer-events:none;
+}
+.result-note{font-size:.9rem;color:var(--muted);margin:0 0 1.2rem}
+.empty-note{
+  display:none;padding:2.4rem 1rem;text-align:center;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Product cards */
+.grid-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfe0ea}
+.card-media{position:relative;overflow:hidden;background:#e8eff4}
+.card-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.76rem;font-weight:800;padding:.25rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.fav{
+  position:absolute;top:.7rem;right:.7rem;width:2.2rem;height:2.2rem;border-radius:50%;
+  border:none;background:rgba(255,255,255,.94);color:var(--muted);font-size:1rem;cursor:pointer;
+  display:grid;place-items:center;transition:all .2s ease;box-shadow:var(--shadow-sm);
+}
+.fav:hover{color:var(--accent);transform:scale(1.08)}
+.fav[aria-pressed="true"]{background:var(--accent);color:#fff}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--brand);line-height:1.4}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem}
+.price{font-weight:800;color:var(--accent);font-size:1.02rem}
+.like-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;font-weight:700;color:var(--muted);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s ease;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4a2a}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.9rem}
+.feature-list li{
+  display:grid;grid-template-columns:auto 1fr;gap:.85rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+}
+.feature-list .num{
+  width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.feature-list strong{color:var(--brand)}
+.feature-list span.desc{display:block;color:var(--muted);font-size:.92rem}
+
+/* Journal */
+.grid-news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.news-card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;
+  transition:transform .26s ease,box-shadow .26s ease;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.news-card h3{font-size:1.12rem;color:var(--brand);margin:.5rem 0 .6rem;line-height:1.45}
+.news-card p{font-size:.93rem;color:var(--muted);margin:0 0 1rem}
+.news-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--brand);border-radius:999px;
+  padding:.35rem .85rem;font-size:.83rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-extra{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.news-extra.open{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:56rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.2rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.faq details[open]{border-color:#c7dbe7;box-shadow:var(--shadow-sm)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1.05rem 0;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:1.02rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--accent);font-weight:700;line-height:1;transition:transform .25s ease;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .answer{padding:0 0 1.15rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line);margin-top:-.2rem;padding-top:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#16303f 60%,#2f6f8f);
+  color:#eaf2f7;border-radius:24px;padding:clamp(2.2rem,5vw,3.6rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .8rem;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.35}
+.cta p{color:#c6d8e3;margin:0;max-width:42em}
+.cta .btn-primary{background:var(--accent);color:#fff}
+.cta .btn-primary:hover{background:#b96438;color:#fff}
+
+/* Footer */
+.site-footer{background:#12212c;color:#b9c9d4;padding-block:3.2rem 1.4rem;margin-top:clamp(2rem,6vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem;letter-spacing:.04em}
+.site-footer p{font-size:.9rem;margin:.35rem 0;color:#a9bcc9}
+.site-footer a{color:#cfe0ea;font-size:.92rem;display:inline-block;padding:.2rem 0}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.84rem;color:#8fa4b3;
+}
+.footer-bottom .tools{display:flex;gap:.8rem;flex-wrap:wrap}
+.footer-bottom button{
+  background:transparent;border:1px solid rgba(255,255,255,.22);color:#cfe0ea;
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.footer-bottom button:hover{border-color:#fff;color:#fff}
+
+/* Toast + modal + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,33,44,.55);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;padding:1.8rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.2rem}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 1.2rem}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.modal label{display:block;font-size:.9rem;font-weight:700;color:var(--brand);margin:.7rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;font-size:.95rem;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:3rem;height:3rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{gap:2.2rem}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:4%;right:4%;top:calc(100% + .5rem);
+    background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch;gap:.2rem;padding:.8rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .nav a::after{display:none}
+  .nav a:hover{background:var(--bg)}
+  .nav a.nav-cta{text-align:center;margin-top:.4rem}
+  .site-header .header-inner{position:relative}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-badge{left:.8rem;bottom:.8rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>欧一级伦</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#products">精品家居</a>
+      <a href="#craft">工艺美学</a>
+      <a href="#journal">设计灵感</a>
+      <a href="#faq">常见问答</a>
+      <a class="nav-cta" href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">欧一级伦 · 现代精品家居</span>
+        <h1 id="heroTitle">欧一级伦，让每一寸居家空间都有分寸感</h1>
+        <p class="lead">欧一级伦专注原创家具与软装体系，以克制线条、耐用材质与温暖配色，为城市家庭构建安静、耐看、可长期共处的居住体验。从单品选购到全屋搭配，一次说清材质、尺寸与使用场景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览欧一级伦系列</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺标准</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>12</strong><span>年家居设计积累</span></div>
+          <div class="stat"><strong>38</strong><span>城市服务网点</span></div>
+          <div class="stat"><strong>96%</strong><span>客户复购与推荐</span></div>
+          <div class="stat"><strong>5年</strong><span>结构质保承诺</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=80" alt="欧一级伦客厅系列展示：浅色沙发与木质边几组合的现代居家空间" loading="eager" width="1100" height="825">
+        <div class="hero-badge">2026 秋冬系列<span>欧一级伦 · 原木与雾蓝</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">SERIES</span>
+        <h2 id="productsTitle">欧一级伦精品系列</h2>
+        <p>按空间场景与材质细分，每件欧一级伦单品都经过尺寸推敲与长期使用测试，方便快速筛选出适合自家户型的选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按品类筛选欧一级伦系列">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="living" aria-pressed="false">客厅</button>
+          <button class="chip" data-filter="bedroom" aria-pressed="false">卧室</button>
+          <button class="chip" data-filter="dining" aria-pressed="false">餐厅</button>
+          <button class="chip" data-filter="study" aria-pressed="false">书房</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索欧一级伦单品，如沙发、床架" aria-label="搜索欧一级伦单品">
+          <span class="hint" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共显示 8 件欧一级伦系列单品</p>
+
+      <div class="grid-products" id="productGrid">
+        <article class="card" data-cat="living" data-name="雾蓝布艺三人沙发">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="欧一级伦雾蓝布艺三人沙发，搭配原木茶几的客厅场景" loading="lazy" width="800" height="600">
+            <span class="card-tag">客厅</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦雾蓝布艺三人沙发">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>雾蓝布艺三人沙发</h3>
+            <p>高回弹海绵坐垫与可拆洗面料，适合 2.6 米以上客厅开间。</p>
+            <div class="card-meta">
+              <span class="price">¥ 6,880</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="living" data-name="原木边几组合">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80" alt="欧一级伦原木边几组合，梯形结构与圆形台面细节" loading="lazy" width="800" height="600">
+            <span class="card-tag">客厅</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦原木边几组合">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>原木边几组合</h3>
+            <p>白蜡木实木框架，大小两件可嵌套收纳，沙发扶手旁刚好。</p>
+            <div class="card-meta">
+              <span class="price">¥ 1,480</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">76</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bedroom" data-name="亚麻软包床架">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="欧一级伦亚麻软包床架，低靠背与浅色床品的卧室空间" loading="lazy" width="800" height="600">
+            <span class="card-tag">卧室</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦亚麻软包床架">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>亚麻软包床架</h3>
+            <p>弧形靠背贴合阅读坐姿，六种尺寸适配 1.5 米与 1.8 米床垫。</p>
+            <div class="card-meta">
+              <span class="price">¥ 5,260</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">93</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bedroom" data-name="静音三斗柜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80" alt="欧一级伦静音三斗柜，哑光面板与隐藏式拉手" loading="lazy" width="800" height="800">
+            <span class="card-tag">卧室</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦静音三斗柜">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>静音三斗柜</h3>
+            <p>阻尼滑轨开合无碰撞声，高抽屉可收纳换季衣物与床品。</p>
+            <div class="card-meta">
+              <span class="price">¥ 2,280</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">54</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dining" data-name="岩板圆角餐桌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80" alt="欧一级伦岩板圆角餐桌，四人位家庭用餐场景" loading="lazy" width="800" height="600">
+            <span class="card-tag">餐厅</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦岩板圆角餐桌">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>岩板圆角餐桌</h3>
+            <p>防刮耐热台面与圆润边缘，日常清洁一次擦净，适合有孩家庭。</p>
+            <div class="card-meta">
+              <span class="price">¥ 4,390</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dining" data-name="曲木餐椅两件套">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" alt="欧一级伦曲木餐椅两件套，蒸汽弯木靠背与编织坐面" loading="lazy" width="800" height="600">
+            <span class="card-tag">餐厅</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦曲木餐椅两件套">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>曲木餐椅两件套</h3>
+            <p>蒸汽弯木靠背贴合腰背，坐面编织透气，单椅承重 120 公斤。</p>
+            <div class="card-meta">
+              <span class="price">¥ 1,960</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-name="窄幅书桌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="欧一级伦窄幅书桌，靠墙摆放的浅木色工作台与台灯" loading="lazy" width="800" height="600">
+            <span class="card-tag">书房</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦窄幅书桌">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>窄幅书桌</h3>
+            <p>48 厘米进深，靠墙不占走道，侧面预留理线孔与插座位。</p>
+            <div class="card-meta">
+              <span class="price">¥ 1,320</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">45</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-name="落地阅读灯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80" alt="欧一级伦落地阅读灯，哑光金属灯杆与暖白光照明效果" loading="lazy" width="800" height="600">
+            <span class="card-tag">书房</span>
+            <button class="fav" aria-pressed="false" aria-label="收藏欧一级伦落地阅读灯">♡</button>
+          </div>
+          <div class="card-body">
+            <h3>落地阅读灯</h3>
+            <p>无频闪暖白光源，三档亮度调节，灯头可俯仰 45 度。</p>
+            <div class="card-meta">
+              <span class="price">¥ 890</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♥ <span class="num">38</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的欧一级伦单品，换一个关键词试试，例如“沙发”“床架”“餐桌”。</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="craft" aria-labelledby="craftTitle">
+    <div class="container split">
+      <div>
+        <span class="sec-label">CRAFT</span>
+        <h2 id="craftTitle">欧一级伦的四道工艺关卡</h2>
+        <p>好看的家居需要经得起时间。欧一级伦把选材、结构、表面处理与出厂检验拆成四个可追溯的环节，让每一件产品都能被家庭成员长期使用。</p>
+        <ul class="feature-list">
+          <li><span class="num">1</span><div><strong>选材把关</strong><span class="desc">实木含水率控制在 8%–12%，面料经色牢度与耐磨测试后入库。</span></div></li>
+          <li><span class="num">2</span><div><strong>结构推敲</strong><span class="desc">重点受力点加宽连接件，床架、餐椅均通过静载与反复开合测试。</span></div></li>
+          <li><span class="num">3</span><div><strong>表面处理</strong><span class="desc">水性漆低气味工艺，触感柔和，减少日常使用中的磕碰痕迹。</span></div></li>
+          <li><span class="num">4</span><div><strong>出厂检验</strong><span class="desc">逐件核对外观、平整度与五金顺滑度，随箱附带养护说明。</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="欧一级伦工作间内的木作打磨与家具表面处理过程" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">JOURNAL</span>
+        <h2 id="journalTitle">欧一级伦设计灵感与家居资讯</h2>
+        <p>从户型改造到软装搭配，把真实居住中的问题整理成可执行的建议，帮助你把欧一级伦单品放进恰当的位置。</p>
+      </div>
+      <div class="grid-news">
+        <article class="news-card">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>小客厅如何用欧一级伦边几释放动线</h3>
+          <p>把茶几换成可嵌套边几，客厅中央留出 80 厘米通道，孩子活动与日常通行都会从容许多。</p>
+          <div class="news-actions">
+            <button class="mini-btn" data-toggle="extra1" aria-expanded="false">展开解读</button>
+            <button class="mini-btn share-btn" data-title="小客厅如何用欧一级伦边几释放动线">分享</button>
+          </div>
+          <div class="news-extra" id="extra1">搭配建议：主沙发深度控制在 95 厘米以内，边几高度略低于沙发扶手，台面留出放杯子的空位，即可兼顾美观与顺手。</div>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-09">2026 年 12 月 9 日</time>
+          <h3>雾蓝色系在冬季空间里的温和用法</h3>
+          <p>雾蓝不是冷感的代名词。配合原木与暖白织物，低饱和冷色反而能让卧室显得安静、干净。</p>
+          <div class="news-actions">
+            <button class="mini-btn" data-toggle="extra2" aria-expanded="false">展开解读</button>
+            <button class="mini-btn share-btn" data-title="雾蓝色系在冬季空间里的温和用法">分享</button>
+          </div>
+          <div class="news-extra" id="extra2">配色比例可参考 60% 中性底色、25% 雾蓝主色、15% 原木点缀。墙面不必通刷，床品与单椅小面积呼应即可。</div>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+          <h3>选餐椅时容易忽略的三个尺寸细节</h3>
+          <p>座面高度、桌下净空与靠背弧度，比外观更直接影响一顿饭的舒适程度。</p>
+          <div class="news-actions">
+            <button class="mini-btn" data-toggle="extra3" aria-expanded="false">展开解读</button>
+            <button class="mini-btn share-btn" data-title="选餐椅时容易忽略的三个尺寸细节">分享</button>
+          </div>
+          <div class="news-extra" id="extra3">常规餐桌高 75 厘米时，座面高度以 43–45 厘米为宜；桌下净空留 18 厘米以上，起坐时膝盖不会顶到桌沿。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">FAQ</span>
+        <h2 id="faqTitle">关于欧一级伦的常见问题</h2>
+        <p>选购前你最关心的材质、交付与保养问题，这里集中回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>欧一级伦家具的交付周期一般是多久？</summary>
+          <div class="answer">常规现货单品在确认地址后 3–7 个工作日发出，需要定制尺寸的款式约 20–30 个工作日。下单前顾问会给出明确的排产时间，并同步物流节点。</div>
+        </details>
+        <details>
+          <summary>布艺沙发和软包床架可以拆洗吗？</summary>
+          <div class="answer">欧一级伦的布艺外套采用拉链式可拆结构，坐垫套与靠背套均可拆下清洗。建议使用中性洗涤剂、冷水手洗或轻柔机洗，阴干后套回，避免高温烘干造成缩水。</div>
+        </details>
+        <details>
+          <summary>实木家具出现色差与纹理差异正常吗？</summary>
+          <div class="answer">属于正常现象。天然木材因生长环境不同，颜色深浅与纹理走向会有差异，这并不影响结构强度。欧一级伦在出厂前会按批次做颜色分级，尽量减少同套产品的视觉落差。</div>
+        </details>
+        <details>
+          <summary>是否支持全屋搭配与上门测量？</summary>
+          <div class="answer">支持。提供户型图或现场描述后，顾问会给出尺寸适配建议与搭配清单；多数城市可预约上门测量，测量结果用于确认进门宽度、电梯尺寸与摆放位置。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="sec-label" style="color:#f0b48c">CONTACT</span>
+          <h2 id="contactTitle">把你的户型交给欧一级伦，一起排布理想的生活节奏</h2>
+          <p>留下面积、家庭成员与偏好的风格，顾问会在一个工作日内回电，说明适合的欧一级伦系列与预算区间，不打扰、不催促。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openContact">预约欧一级伦顾问</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>欧一级伦</h3>
+        <p>专注现代精品家居与空间美学，提供原创家具、软装搭配与全屋设计服务。</p>
+        <p>服务时间：周一至周日 9:00–20:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#products">欧一级伦精品系列</a></li>
+          <li><a href="#craft">工艺美学</a></li>
+          <li><a href="#journal">设计灵感</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门单品</h3>
+        <ul class="footer-links">
+          <li><a href="#products">雾蓝布艺三人沙发</a></li>
+          <li><a href="#products">亚麻软包床架</a></li>
+          <li><a href="#products">岩板圆角餐桌</a></li>
+          <li><a href="#products">曲木餐椅两件套</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>咨询热线：400-806-2026</p>
+        <p>邮箱：hello@ouyilun-home.cn</p>
+        <p>展厅地址：静安区安远路 88 号 3 层</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧一级伦家居 版权所有 · 用克制设计陪伴长期居住</span>
+      <span class="tools">
+        <button id="copyLink">复制本页链接</button>
+        <button id="reportBtn">问题反馈</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <h3 id="modalTitle">预约欧一级伦顾问</h3>
+    <p id="modalDesc">填写基本信息，顾问将在一个工作日内与你联系。</p>
+    <form id="modalForm">
+      <label for="nameField">称呼</label>
+      <input id="nameField" type="text" placeholder="例如：陈女士" required>
+      <label for="phoneField">联系方式</label>
+      <input id="phoneField" type="tel" placeholder="手机号或微信号" required>
+      <label for="noteField">需求说明</label>
+      <textarea id="noteField" placeholder="房屋面积、户型、期望风格与预算区间"></textarea>
+      <div class="modal-actions" style="margin-top:1.2rem">
+        <button type="button" class="btn btn-ghost" id="modalCancel">关闭</button>
+        <button type="submit" class="btn btn-primary">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.ouyilun-home.cn/#website",
+      "name":"欧一级伦",
+      "url":"https://www.ouyilun-home.cn/",
+      "description":"欧一级伦专注现代精品家居与空间美学，提供原创家具、软装搭配与全屋设计服务。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.ouyilun-home.cn/#organization"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.ouyilun-home.cn/#organization",
+      "name":"欧一级伦",
+      "description":"欧一级伦是专注现代精品家居、原创家具与全屋软装搭配的品牌。",
+      "logo":"https://www.ouyilun-home.cn/logo.png",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-806-2026",
+        "contactType":"customer service",
+        "areaServed":"CN",
+        "availableLanguage":"zh-CN"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchQ = !q || name.indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = '共显示 ' + shown + ' 件欧一级伦系列单品';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Favorites */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '♡' : '♥';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      numEl.textContent = on ? count - 1 : count + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.style.color = on ? '' : '#c9744a';
+    });
+  });
+
+  /* Journal expand */
+  document.querySelectorAll('[data-toggle]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-toggle'));
+      var open = target.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起解读' : '展开解读';
+      btn.classList.toggle('active', open);
+    });
+  });
+
+  /* Share */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '欧一级伦家居';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + location.href).then(function(){
+          toast('文章链接已复制，快去分享吧');
+        }).catch(function(){ toast('分享内容：' + title); });
+      } else {
+        toast('分享内容：' + title);
+      }
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var modalBox = document.getElementById('modalBox');
+
+  function openModal(title, desc, isReport){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    mask.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    modalForm.reset();
+    modalForm.querySelectorAll('label').forEach(function(l){ l.style.display='block'; });
+    modalBox.dataset.mode = isReport ? 'report' : 'contact';
+  }
+  function closeModal(){
+    mask.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('openContact').addEventListener('click', function(){
+    openModal('预约欧一级伦顾问','填写基本信息，顾问将在一个工作日内与你联系。', false);
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈','如页面信息有误或体验不佳，请告诉我们，我们会尽快核实。', true);
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('open')) closeModal(); });
+
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mode = modalBox.dataset.mode;
+    closeModal();
+    toast(mode === 'report' ? '反馈已提交，感谢你的建议' : '预约信息已提交，顾问将尽快联系你');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
